@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>林知远 · 个人作品集</title>
+  <meta name="description" content="林知远的个人作品集，展示前端开发项目、技术栈与联系方式。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="主导航">
+      <a href="#hero" class="logo">知远<span class="dot">.</span></a>
+      <button class="nav-toggle" aria-label="切换导航" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#projects">项目</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">你好，我是</p>
+        <h1>林知远</h1>
+        <p class="role">
+          全栈开发者 · 关注<span class="typed" id="typed"></span>
+        </p>
+        <p class="lead">
+          热爱把想法变成真实可用的产品。擅长用简洁的代码与细腻的交互，
+          构建兼具性能与美感的前端应用。
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">查看项目</a>
+          <a href="#contact" class="btn btn-ghost">联系我</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="avatar-ring">
+          <div class="avatar">LZY</div>
+        </div>
+        <div class="floating-card card-1">React · TypeScript</div>
+        <div class="floating-card card-2">Node.js · 设计系统</div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-head">
+        <span class="section-tag">01</span>
+        <h2>关于我</h2>
+      </div>
+      <div class="about-grid">
+        <p>
+          我是一名拥有 5 年经验的全栈开发者，自大学起就沉浸在 Web 技术的世界里。
+          从最初的静态页面到复杂的企业级应用，我始终保持对技术的好奇心与敬畏。
+        </p>
+        <p>
+          我喜欢从用户角度思考问题，把复杂的需求拆解成清晰优雅的解决方案。
+          工作之余，我会写技术博客、参与开源项目，也爱在周末做一些有趣的小工具。
+        </p>
+      </div>
+      <ul class="stats">
+        <li><strong>5+</strong><span>年开发经验</span></li>
+        <li><strong>20+</strong><span>完成项目</span></li>
+        <li><strong>8</strong><span>开源仓库</span></li>
+        <li><strong>3</strong><span>技术分享</span></li>
+      </ul>
+    </section>
+
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <span class="section-tag">02</span>
+        <h2>技术栈</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>前端</h3>
+          <p>React、Vue、TypeScript、HTML5、CSS3、Tailwind CSS</p>
+        </div>
+        <div class="skill-card">
+          <h3>后端</h3>
+          <p>Node.js、Express、NestJS、PostgreSQL、Redis</p>
+        </div>
+        <div class="skill-card">
+          <h3>工程化</h3>
+          <p>Vite、Webpack、Docker、CI/CD、单元测试与性能优化</p>
+        </div>
+        <div class="skill-card">
+          <h3>设计</h3>
+          <p>Figma、交互设计、设计系统、响应式布局</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <span class="section-tag">03</span>
+        <h2>精选项目</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-cover cover-a">01</div>
+          <div class="project-body">
+            <h3>云端笔记</h3>
+            <p>支持实时协作与 Markdown 的轻量笔记应用，专注于流畅的写作体验。</p>
+            <div class="tags"><span>React</span><span>WebSocket</span><span>Node.js</span></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-cover cover-b">02</div>
+          <div class="project-body">
+            <h3>数据看板</h3>
+            <p>面向运营团队的可视化分析平台，提供实时指标与自定义报表。</p>
+            <div class="tags"><span>Vue</span><span>ECharts</span><span>TypeScript</span></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-cover cover-c">03</div>
+          <div class="project-body">
+            <h3>个人知识库</h3>
+            <p>基于本地优先理念的文档管理工具，支持全文搜索与双链笔记。</p>
+            <div class="tags"><span>Vite</span><span>IndexedDB</span><span>Design System</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <div>
+          <h2>一起聊聊？</h2>
+          <p>如果你有有趣的项目或想法，欢迎随时联系我。</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> 林知远 · 用代码记录生活</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
